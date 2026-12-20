@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b112e" />
+      <stop offset="55%" stop-color="#151b47" />
+      <stop offset="100%" stop-color="#080d22" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="25%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="80%" cy="80%" r="58%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.07" />
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#67e8f9" stop-opacity="1" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect width="512" height="512" rx="112" fill="url(#glowCyan)" />
+  <rect width="512" height="512" rx="112" fill="url(#glowViolet)" />
+
+  <!-- Outer viewfinder corners -->
+  <g stroke="#bae6fd" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.9">
+    <path d="M108 168 V124 C108 115 115 108 124 108 H168" />
+    <path d="M344 108 H388 C397 108 404 115 404 124 V168" />
+    <path d="M108 344 V388 C108 397 115 404 124 404 H168" />
+    <path d="M344 404 H388 C397 404 404 397 404 388 V344" />
+  </g>
+
+  <!-- Liquid glass business card -->
+  <rect x="132" y="168" width="248" height="176" rx="28" fill="url(#glassCard)" stroke="#ffffff" stroke-opacity="0.38" stroke-width="4" />
+
+  <!-- Card avatar + lines -->
+  <circle cx="192" cy="232" r="24" fill="#67e8f9" fill-opacity="0.88" />
+  <rect x="236" y="214" width="110" height="16" rx="8" fill="#ffffff" fill-opacity="0.9" />
+  <rect x="236" y="242" width="76" height="12" rx="6" fill="#cbd5e1" fill-opacity="0.68" />
+  <rect x="168" y="286" width="178" height="12" rx="6" fill="#94a3b8" fill-opacity="0.52" />
+  <rect x="168" y="308" width="124" height="10" rx="5" fill="#94a3b8" fill-opacity="0.38" />
+
+  <!-- Scanning laser beam -->
+  <rect x="116" y="252" width="280" height="8" rx="4" fill="url(#beam)" />
+</svg>

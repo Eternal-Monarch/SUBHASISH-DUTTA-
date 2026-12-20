@@ -1,0 +1,6 @@
+{
+  "name": "Universal Card Scanner",
+  "description": "Multilingual visiting and business card scanner with a Liquid Glass & Fluid Material interface, Bangla & English UI, and one-tap vCard 3.0 contact saving.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
